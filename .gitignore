@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data / results（按需调整）
+data/
+outputs/
+results/
+logs/
+
+# IDE
+.vscode/
+.idea/

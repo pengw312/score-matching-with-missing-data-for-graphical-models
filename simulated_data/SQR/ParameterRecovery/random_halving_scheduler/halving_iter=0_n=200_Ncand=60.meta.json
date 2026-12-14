@@ -1,0 +1,82 @@
+{
+  "dim": 3,
+  "missing_prob": 0.2,
+  "dims_to_trunc": 3,
+  "sample_sizes": [
+    200
+  ],
+  "iter": 0,
+  "sample_size": 200,
+  "n_candidates": 60,
+  "eta": 3,
+  "seed": 123,
+  "min_success_rate": 0.0,
+  "budgets": [
+    {
+      "nepochs": 400,
+      "niters": 60,
+      "nrep": 1
+    },
+    {
+      "nepochs": 1500,
+      "niters": 120,
+      "nrep": 2
+    },
+    {
+      "nepochs": 5000,
+      "niters": 200,
+      "nrep": 5
+    }
+  ],
+  "search_space": {
+    "lr": "log-uniform in [1e-4, 2e-2]",
+    "ncopies": [
+      20,
+      50,
+      100
+    ],
+    "batch_size": [
+      20,
+      50,
+      100
+    ],
+    "max_norm": [
+      0.5,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "g_weight": [
+      0.02,
+      0.05,
+      0.1,
+      0.3
+    ],
+    "phi_mean": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "phi_std": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "max_attempts": [
+      1000
+    ],
+    "factor": [
+      0.2,
+      0.5,
+      0.8
+    ],
+    "patience": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "weight_decay": 0.0001
+  },
+  "ranking_metric": "mean_precision_rel (smaller is better)"
+}
